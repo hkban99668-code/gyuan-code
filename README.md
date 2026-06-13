@@ -2,11 +2,14 @@
 
 终端里的 AI 编程助手（agentic coding CLI）。基于对 Claude Code 架构的学习研究，用 TypeScript 从零实现的精简版：Agent 主循环、工具系统、三态权限、流式终端 UI 一应俱全，开箱可用。
 
-```
-✻ Gyuan Code v0.1.0
-模型 claude-sonnet-4-6 · provider anthropic
-目录 ~/my-project
-```
+[![CI](https://github.com/hkban99668-code/gyuan-code/actions/workflows/ci.yml/badge.svg)](https://github.com/hkban99668-code/gyuan-code/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Node](https://img.shields.io/badge/node-%E2%89%A520-brightgreen)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
+
+![Gyuan Code 运行示例](assets/screenshot.png)
+
+> 上图：让 Gyuan Code 实现一个带单元测试的函数 —— 它自动维护任务清单、写代码、跑测试并汇报结果（真实运行截图）。
 
 ## 功能
 
